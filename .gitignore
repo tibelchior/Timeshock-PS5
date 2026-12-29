@@ -1,0 +1,16 @@
+# Never commit the game, anything derived from it, or build output.
+/game/
+/generated/
+/build/
+/dist/
+/work/
+/data/
+# Console icon and wallpaper are the game's own artwork: bring your own, see art/README.md
+/art/*.png
+/art/*.jpg
+/art/*.dds
+.DS_Store
+*.o
+*.a
+*.log
+__pycache__/

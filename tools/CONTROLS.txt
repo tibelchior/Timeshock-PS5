@@ -1,0 +1,14 @@
+Pro Pinball: Timeshock! - PS5 controls
+
+Left flipper        L1 or L2
+Right flipper       R1 or R2
+Start a game        Triangle
+Launch ball, select Cross
+Nudge               left stick (left, right, up); Square also nudges up
+Pause, back         Options or Circle
+Menus               D-pad
+Change view         touchpad button
+Performance panel   L3 + R3
+
+High-score initials: D-pad, stick or flippers move, Cross selects, Square deletes, Triangle is a space,
+Circle closes the keyboard and leaves the game's own flipper method.
