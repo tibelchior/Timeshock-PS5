@@ -5,7 +5,7 @@ Win32/DirectX layer. Based on the Fantastic Journey port. No game code or data i
 To play: unpack the release zip into `/data/homebrew/` and add your game files to `PPSA99823/TS/`.
 
 ## Game files
-Put these from your own [Windows CD](https://archive.org/download/propinballtimeshock_201908) in `game/TS/`: `DAT/PC/`, `DAT/GEN/`, `WINBALL.EXE`, `PICN1113.DLL` and a
+Put these from your own Windows CD in `game/TS/`: `DAT/PC/`, `DAT/GEN/`, `WINBALL.EXE`, `PICN1113.DLL` and a
 `winst.cfg` containing `Eng`. The music is on the CD's audio tracks: add them as `game/TS/music/2.mp3` ... `33.mp3`.
 The game runs without them, with no music. Only the exact executables the port was made from are accepted.
 
